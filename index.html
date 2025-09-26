@@ -1,0 +1,45 @@
+<html>
+<head>
+<title>
+web animation    
+</title>
+<style>
+    .bigbox{
+    width: 100%;
+    height: 100%;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    } 
+    .smallbox{
+    background-color: lightblue;
+    color: white;
+    border:solid white 3px;
+    height: 50px;
+    width: 350px;
+    overflow: hidden;
+        }
+    .slidetext{
+    font-size: x-large;
+    display: inline-block;
+    white-space: nowrap;
+    animation: slidetext 5s  infinite linear;
+    }
+    @keyframes slidetext{
+        0%{ transform: translateX(100%)};
+    
+        50%{transform: translateX(-20%)};
+        
+      100%{transform: translateX(-140%)};
+    }
+</style>
+</head>
+<body>
+<div class=" bigbox">
+<div class="smallbox">
+<span class="slidetext">welcome to css animation</span>
+</div>
+</div>
+</body>
+</html>
